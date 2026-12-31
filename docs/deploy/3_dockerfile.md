@@ -51,7 +51,7 @@ PR 은 4단계에서 엽니다. 먼저 VM 에서 이 브랜치의 코드로 이�
   # 홈 폴더로 이동합니다
   cd ~
   # GitHub 의 저장소를 받습니다. -b container: 받을 브랜치
-  git clone -b container https://github.com/사용자이름/shop-backend.git
+  git clone -b container https://github.com/qkskekdud-beep/shop-backend.git
   # 받은 폴더로 이동합니다
   cd shop-backend
   ```
