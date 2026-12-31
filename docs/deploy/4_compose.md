@@ -86,7 +86,7 @@ SQL 은 데이터 접근 계층(`app/db/`)에만 있어, 상품과 주문의 엔
   **내 컴퓨터**
 
   ```bash
-  scp -i $HOME/.ssh/shop-vm .env student@고정외부IP:shop-backend/.env
+  scp -i $HOME/.ssh/shop-vm .env student@34.47.80.132:shop-backend/.env
   ```
 
   `-i` 뒤는 개인키 파일, `.env` 는 보낼 파일, 콜론(`:`) 뒤는 VM 에 저장할 위치입니다.
